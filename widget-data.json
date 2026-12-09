@@ -5,10 +5,10 @@
     "name": "Obits 1",
     "category": "template",
     "demoLink": "https://www.sonzinimortuary.com/obituary-widgets/#e893ded8",
-    "description": "Obituaries displayed in a grid with the ability to change the number of obituaries displayed and the number of columns. Text is overlayed on top of the image.",
+    "description": "Grid of recent obituaries with the name and date of death over each photo. Default: 12 obituaries in 6 columns (2 rows). Doesn't move on its own. \"Enable Slide Obituaries\" (off by default) adds arrows below the grid that page to the next group, labeled \"Previous\" and \"Next\" by default; clear \"Previous Arrow Text\" and \"Next Text\" to show arrows only. Options: \"Show City\", \"Show Branch\", \"Hide Dates\", \"Show Date of Birth\", \"Filter by Location\".",
     "useCase": "Homepage",
     "limitations": "",
-    "notes": "",
+    "notes": "Arrows: \"Enable Slide Obituaries\" (enableSlideObit), off by default.",
     "widgetId": "d897bbed6b544b64a831cbb3a8ef5a6d",
     "widgetVersion": "450",
     "widgetSettings": {
@@ -33,7 +33,19 @@
       "wipeColor": "#8b0000",
       "imgObjectFit": "cover",
       "obitLayout": "sixCol",
-      "filterNavGap": "30"
+      "filterNavGap": "30",
+      "enableSlideObit": false,
+      "showCity": false,
+      "showBranch": false,
+      "hideDates": false,
+      "showDateOfBirth": false,
+      "filterLocation": false,
+      "locationID": "",
+      "showLocationNav": false,
+      "useCollectionOnly": false,
+      "obituaries": "0",
+      "hideLoader": false,
+      "lineHeight": ""
     }
   },
   {
@@ -42,12 +54,12 @@
     "name": "Obits 2",
     "category": "template",
     "demoLink": "https://www.sonzinimortuary.com/obituary-widgets/#9de65c94",
-    "description": "Similar to Obits 1, obituaries are displayed in a grid with the ability to change the number of obituaries displayed and the number of columns. Text is shown below the image.",
+    "description": "Grid of recent obituaries with the photo on top and the name and dates below it. Default: 12 obituaries in 6 columns. Static by default: no arrows and no movement. \"Enable Slide Obituaries\" adds prev/next arrows on each side of the grid that page to the next group; \"Use Unicode Arrow Designs\" or \"Use Fontawesome Arrows\" change the arrow style. Options: \"Obituary Layout\" (1 or 3-7 columns), \"1 Column on Mobile\", \"Hide City\", \"Show Date of Birth\", \"Show Age at Death\", \"Full Month\", \"Filter By Location\".",
     "useCase": "Homepage",
     "limitations": "",
-    "notes": "",
+    "notes": "Most-used homepage obit widget; on about half of our templates. Arrows: \"Enable Slide Obituaries\" (enableSlideObit), off by default. \"Use Unicode Arrow Designs\" (useArrowDesign) only changes the arrow style.",
     "widgetId": "8905afc7e3f842caaadb6cdb57778ee0",
-    "widgetVersion": "564",
+    "widgetVersion": "565",
     "widgetSettings": {
       "obitCount": "12",
       "hideSliderNavBorder": false,
@@ -66,6 +78,7 @@
       "lineHeight": "initial",
       "nameLineHeight": "24",
       "obitLayout": "sixCol",
+      "oneColumnMobile": false,
       "gridGap": "5",
       "objectFit": "cover",
       "transparentBorderWidth": "1px",
@@ -76,7 +89,24 @@
       "fontawesomeIconNext": "<i class=\"fas fa-arrow-left\"></i>",
       "fontawesomeIconPrev": "<i class=\"fas fa-arrow-right\"></i>",
       "filterNavGap": "30",
-      "hoveropt": ""
+      "hoveropt": "",
+      "locale": "",
+      "enableSlideObit": false,
+      "showbranch": false,
+      "hideDates": false,
+      "showDateOfBirth": false,
+      "showAge": false,
+      "unbreakable_last_names": false,
+      "filterLocation": false,
+      "locationID": "",
+      "showLocationNav": false,
+      "customEnvironment": "",
+      "hideLoader": false,
+      "roundObit": false,
+      "layoutSquare": false,
+      "transparentBorder": false,
+      "matchHeight": false,
+      "useFontawesomeIcon": false
     }
   },
   {
@@ -85,12 +115,12 @@
     "name": "Obits 6",
     "category": "template",
     "demoLink": "https://www.sonzinimortuary.com/obituary-widgets/#1097b80c",
-    "description": "Each obituary is displayed as it's own card on a sliding grid.",
+    "description": "Paged grid of obituary cards, each with the photo on the left and the name and date of death on the right. 3 columns show per page. \"Number of Columns\" is the total across all pages and \"Number of Rows\" is how many cards each column holds, so the defaults (12 columns, 3 rows) show 9 cards per page across 4 pages. Prev/next arrows and dots below the grid; doesn't move on its own. Options: \"Vertical Obituary Layout?\", \"Enable Location Filter?\", \"Show Date of Birth\", \"Show Branch\", \"Show City\".",
     "useCase": "Homepage",
     "limitations": "",
-    "notes": "",
+    "notes": "On only one or two templates.",
     "widgetId": "d7e5dfff1c59454aa9e9b091c6030c44",
-    "widgetVersion": "255",
+    "widgetVersion": "256",
     "widgetSettings": {
       "numOfCols": "12",
       "numOfRows": "3",
@@ -117,7 +147,17 @@
       "nameHoverColor": "#ffffff",
       "dateHoverColor": "#ffffff",
       "branchHoverColor": "#ffffff",
-      "cityHoverColor": "#ffffff"
+      "cityHoverColor": "#ffffff",
+      "verticalObits": false,
+      "branchFilter": false,
+      "locale": "",
+      "showDateOfBirth": false,
+      "showBranch": false,
+      "showCity": false,
+      "atCemetery": false,
+      "filterLocation": false,
+      "colorPicker1": "#1e3783",
+      "hideObitBoxShadow": false
     }
   },
   {
@@ -126,10 +166,10 @@
     "name": "Obits Infinite Slider",
     "category": "template",
     "demoLink": "https://www.sonzinimortuary.com/obituary-widgets/#fee6b6b2",
-    "description": "Moving carousel showing the most recent 12 obituaries. The carousel pauses when hovered and displays the name and date of death for that obituary. Two rows can be enabled to show the most recent 24.",
+    "description": "Continuously scrolling rows of obituary photos that move on their own and pause on hover. \"Obituary Count\" is 5 (one row) or 10 (two rows, scrolling in opposite directions); the rows fade out at the edges. The name and date show on hover, or below each photo with \"Show Obit Info Below Image\" (or \"MOBILE ONLY - Show Info Below Image\"). No arrows. Avoid when a client finds movement distracting.",
     "useCase": "Homepage",
     "limitations": "",
-    "notes": "Row 1: 1-12, Row 2: 13-24",
+    "notes": "\"Obituary Count\" (obitCount) only takes 5 or 10. \"Show 2 Rows on Mobile\" needs it set to 10. Requesters sometimes call this the \"obit slider.\"",
     "widgetId": "b7b502f0051142c79b485fc2538976c4",
     "widgetVersion": "40",
     "widgetSettings": {
@@ -143,7 +183,13 @@
       "bottomScrollSpeed": "slow",
       "loadingTextColor": "#4a4a4a",
       "showInfoBelow": false,
-      "showBranch": false
+      "showBranch": false,
+      "hideDates": false,
+      "showDateOfBirth": false,
+      "mobileOnlyInfoBelow": false,
+      "twoMobileRows": false,
+      "filterLocation": false,
+      "hideLoader": false
     }
   },
   {
@@ -152,10 +198,10 @@
     "name": "Obit Hover Cards",
     "category": "additional",
     "demoLink": "https://www.sonzinimortuary.com/obituary-widgets/#fc730a98",
-    "description": "Obituaries displayed as hoverable cards with additional information revealed on hover.",
+    "description": "Row of tall photo cards with the name over the bottom of each photo; hovering raises the card and shows more details. Default: 4 across. Static by default; \"Enable Slide Obituaries\" adds \"Previous\"/\"Next\" arrows below the cards, the same as Obits 1.",
     "useCase": "Homepage",
     "limitations": "",
-    "notes": "",
+    "notes": "Arrows: \"Enable Slide Obituaries\" (enableSlideObit), off by default.",
     "widgetId": "b94e4f8b3fe94ed685c3124b450a0f84",
     "widgetVersion": "164",
     "widgetSettings": {
@@ -169,10 +215,12 @@
       "showDateOfBirth": false,
       "locationNav": [
         {
-          "locationName": "Location 1"
+          "locationName": "Location 1",
+          "locationID": ""
         },
         {
-          "locationName": "Location 1"
+          "locationName": "Location 1",
+          "locationID": ""
         }
       ],
       "scrollOffset": "180",
@@ -183,7 +231,14 @@
       "animationType": "raiseCard",
       "imgObjectFit": "cover",
       "loadingTextColor": "#000000",
-      "filterNavGap": "30"
+      "filterNavGap": "30",
+      "singleColumn": false,
+      "enableSlideObit": false,
+      "hideDates": false,
+      "filterLocation": false,
+      "locationID": "",
+      "showLocationNav": false,
+      "hideLoader": false
     }
   },
   {
@@ -192,7 +247,7 @@
     "name": "Obit Service Cards",
     "category": "popular",
     "demoLink": "https://www.sonzinimortuary.com/upcoming-services/#2704ed98",
-    "description": "Cards displaying upcoming funeral services for each Obituary with details like date, time, and location.",
+    "description": "Cards for upcoming services taken from obituaries, each with the service date, time, location, and a View Obituary link. Default: 6 cards in a grid; can switch to a carousel. Optional location dropdown for multi-location sites.",
     "useCase": "Upcoming Services page",
     "limitations": "",
     "notes": "",
@@ -225,7 +280,7 @@
     "name": "Obituary Landscape Cards",
     "category": "additional",
     "demoLink": "https://www.sonzinimortuary.com/obituary-widgets/#0d8790ee",
-    "description": "Landscape-oriented cards that display a preview of the obituary with a link to the full obituary page.",
+    "description": "One large landscape card at a time: photo with the name and date on the left; the date, an obituary preview, and a View Full Obituary button on the right. An arrow in the card's top-right corner moves to the next obituary. \"Number of Obituaries\" (default 6) sets how many are in the carousel. Options: \"Hide Date\", \"Show Date Of Birth\", \"Filter by Location\", \"Navigation Arrows Icon\".",
     "useCase": "Homepage",
     "limitations": "",
     "notes": "",
@@ -237,7 +292,11 @@
       "newEnv": "prod",
       "prevArrowSize": "38",
       "nextArrowSize": "38",
-      "loadingTextColor": "#000000"
+      "loadingTextColor": "#000000",
+      "filterLocation": false,
+      "hideLoader": false,
+      "hideDate": false,
+      "showDateOfBirth": false
     }
   },
   {
@@ -246,7 +305,7 @@
     "name": "Obit Slider",
     "category": "additional",
     "demoLink": "https://www.sonzinimortuary.com/obituary-widgets/#a3814e0c",
-    "description": "A slider widget for displaying a single obituary at a time in a horizontal carousel.",
+    "description": "One large obituary at a time: photo on the left; the name, date of death, an obituary preview, and Visit Tribute and Send Flowers buttons on the right (a View Livestream button is also available). Side arrows move between obituaries; it doesn't advance on its own. \"Number of obits to showcase\" defaults to 8. Buttons can be turned off under \"Disable Buttons\" or renamed under \"Button Text\". Options: \"Display Date of Birth\", \"Display City of Residence\", \"Filter Location\".",
     "useCase": "Homepage",
     "limitations": "",
     "notes": "",
@@ -262,7 +321,11 @@
       "customEnvironment": "http://localhost",
       "errorTextColor": "#000000",
       "showDob": false,
-      "showDod": false
+      "showDod": false,
+      "disableFlowerButton": false,
+      "disableLivestreamButton": false,
+      "showCor": false,
+      "filterLocation": false
     }
   },
   {
@@ -271,7 +334,7 @@
     "name": "Obit Page",
     "category": "template",
     "demoLink": "https://www.sonzinimortuary.com/obituaries#bc7a017d",
-    "description": "Classic widget for the obit page with the cards stacked vertically. \"Simple Obit Card\" option hides the obituary preview and creates smaller cards in a 2 column grid.",
+    "description": "Obituary listing page with a search bar and obituary cards stacked in one column, 10 per page. Each card shows the photo, name, dates, an obituary preview, and buttons (Visit Obituary, Send Flowers, Livestream, Plant a Tree, Send a Gift). \"Simple Obit Card\" hides the preview and shows smaller cards in 2 columns. Options include branch emblems, advanced search, and branch and location filters.",
     "useCase": "Obituary page",
     "limitations": "",
     "notes": "",
@@ -297,7 +360,14 @@
       "showAdvancedSearch": false,
       "showBranchFilter": false,
       "showLocationFilter": false,
-      "useMinimalCards": false
+      "useMinimalCards": false,
+      "locale": "",
+      "showDob": false,
+      "showServices": false,
+      "atCemetery": false,
+      "colorName": false,
+      "showCity": false,
+      "showBranch": false
     }
   },
   {
@@ -311,7 +381,7 @@
     "limitations": "",
     "notes": "",
     "widgetId": "9f06c98642774bc2bee2df3e66291a20",
-    "widgetVersion": "41",
+    "widgetVersion": "44",
     "widgetSettings": {
       "searchText": "Find a loved one...",
       "showLocationDropdown": false,
@@ -340,7 +410,13 @@
       "capBtnText": false,
       "monthDayDates": false,
       "veteranOnly": false,
-      "hideDates": false
+      "hideDates": false,
+      "flowersToGifts": false,
+      "filterLocation": false,
+      "locationID": "",
+      "customEnvironment": "",
+      "fullOpacity": false,
+      "bwImages": false
     }
   },
   {
@@ -349,10 +425,10 @@
     "name": "Obituary Search",
     "category": "template",
     "demoLink": "https://www.sonzinimortuary.com/#1641784833",
-    "description": "Search widget for finding obituaries by name. Redirects to the obituary page with search results.",
+    "description": "Search bar for finding an obituary by name. It sends visitors to the obituary listing page for results, so its link to that page must be set. The button text and search icon can be changed.",
     "useCase": "Homepage",
     "limitations": "",
-    "notes": "",
+    "notes": "Different from Obit Search Dropdown, which shows matching names as you type.",
     "widgetId": "c8ab07047da947b2bdc59cc45d9f458e",
     "widgetVersion": "121",
     "widgetSettings": {
@@ -363,7 +439,8 @@
       "searchBtnText": "Search",
       "searchIcon": "<svg aria-hidden=\"true\" focusable=\"false\" data-prefix=\"fas\" data-icon=\"magnifying-glass\" class=\"svg-inline--fa fa-magnifying-glass\" role=\"img\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><path fill=\"currentColor\" d=\"M500.3 443.7l-119.7-119.7c27.22-40.41 40.65-90.9 33.46-144.7C401.8 87.79 326.8 13.32 235.2 1.723C99.01-15.51-15.51 99.01 1.724 235.2c11.6 91.64 86.08 166.7 177.6 178.9c53.8 7.189 104.3-6.236 144.7-33.46l119.7 119.7c15.62 15.62 40.95 15.62 56.57 0C515.9 484.7 515.9 459.3 500.3 443.7zM79.1 208c0-70.58 57.42-128 128-128s128 57.42 128 128c0 70.58-57.42 128-128 128S79.1 278.6 79.1 208z\"></path></svg>",
       "showSearchIcon": true,
-      "searchIconInside": false
+      "searchIconInside": false,
+      "useCustomIcon": false
     }
   },
   {
@@ -388,7 +465,8 @@
       "headerUppercase": false,
       "firstLast": false,
       "multiLocation": false,
-      "sortLocationById": false
+      "sortLocationById": false,
+      "buttonPosition": false
     }
   },
   {
@@ -397,10 +475,10 @@
     "name": "Send Flowers",
     "category": "template",
     "demoLink": "",
-    "description": "Version 1 of our Send Flowers widget on the send flowers page.",
+    "description": "Grid of recent obituaries, each with a small photo on the left and the name, date, and a Send Flowers button on the right. Default: 12 obituaries (\"Number of Obituaries Displayed\") in 3 columns (\"Desktop Column Number\"), 2 on tablet and mobile. No arrows by default; \"Add Navigation Slider Buttons\" adds prev/next arrows. Options: \"Button Text\", \"Hide Dates\", \"Hide Flower Button\", \"Filter by Location\".",
     "useCase": "Send Flowers page",
     "limitations": "",
-    "notes": "",
+    "notes": "Arrows: \"Add Navigation Slider Buttons\" (addSliderButtons), off by default.",
     "widgetId": "02550d2e07d14fdb96156900a12b2283",
     "widgetVersion": "160",
     "widgetSettings": {
@@ -417,7 +495,12 @@
       "tabletAlignButton": "flex-start",
       "mobileAlignButton": "center",
       "containerBoxShadow": "#ffffff",
-      "shadowBottomThickness": "3"
+      "shadowBottomThickness": "3",
+      "hideObitDates": false,
+      "hideFlowerButton": false,
+      "filterLocation": false,
+      "addSliderButtons": false,
+      "shadowRightThickness": ""
     }
   },
   {
@@ -426,7 +509,7 @@
     "name": "V2 Send Flowers",
     "category": "template",
     "demoLink": "https://www.sonzinimortuary.com/send-flowers/#1980026370",
-    "description": "Version 2 of our Send Flowers widget on the send flowers page with enhanced card layout.",
+    "description": "Newer version of Send Flowers: obituary cards in 3 columns, each with a photo, name, date, and location, and a full-width Send Flowers button underneath. 12 per page (\"Number of Obituaries\") with numbered page buttons below. Options: \"Hide Dates\", \"Show Formatted Dates\", \"Hide Date of Birth\", \"Hide Branch\", \"Only Show Veterans\", \"Hide Obits with Send Flowers Turned Off\", \"Filter by Location\".",
     "useCase": "Send Flowers page",
     "limitations": "",
     "notes": "",
@@ -442,7 +525,15 @@
       "hideDivider": true,
       "hideBranch": false,
       "capBtnText": false,
-      "hideNoFlowerObits": false
+      "hideNoFlowerObits": false,
+      "hideDates": false,
+      "veteranOnly": false,
+      "filterLocation": false,
+      "locationID": "",
+      "customEnvironment": "",
+      "fullOpacity": false,
+      "circleImages": false,
+      "obitLineHeight": "1.3"
     }
   },
   {
@@ -456,7 +547,7 @@
     "limitations": "No price filter, No category dropdown: Categories are displayed in a row above the merchandise.",
     "notes": "",
     "widgetId": "f1d49e514c6d4cd9bdaac9cf77500fd7",
-    "widgetVersion": "648",
+    "widgetVersion": "649",
     "widgetSettings": {
       "perPage": "10",
       "numberOfPageLinks": "10",
@@ -466,7 +557,16 @@
       "removeBrList": true,
       "categoryColor": "#0b1a32",
       "catAllCaps": true,
-      "nextPrevAllCaps": true
+      "nextPrevAllCaps": true,
+      "startingCat": "",
+      "hiddenCats": "0",
+      "customCategories": "0",
+      "searchMerch": false,
+      "searchBelowCats": false,
+      "hidePrice": false,
+      "removeBR": false,
+      "removedSortby": false,
+      "wrapMerchCats": false
     }
   },
   {
@@ -475,19 +575,24 @@
     "name": "Merchandise V2",
     "category": "template",
     "demoLink": "https://www.sonzinimortuary.com/merchandise/#1554431903",
-    "description": "Version 2 of our Merchandise widget with improved layout and additional features such as price filtering.",
+    "description": "Products from Manage2 Products in a grid (default) or list, 6 per page, with category, price, and sort filters and a View Details button. Newer version of Merchandise.",
     "useCase": "Merchandise page",
     "limitations": "",
     "notes": "",
     "widgetId": "985fa341e6c940afb1a93bfff830994a",
-    "widgetVersion": "14",
+    "widgetVersion": "15",
     "widgetSettings": {
       "merchPerPage": "6",
       "categoryFilter": true,
       "priceFilter": true,
       "sortFilter": true,
       "defaultView": "grid",
-      "buttonText": "View Details"
+      "buttonText": "View Details",
+      "hideGridDescription": false,
+      "excludeCategoryList": "0",
+      "startingCatId": "",
+      "imgFull": false,
+      "hidePrice": false
     }
   },
   {
@@ -523,7 +628,12 @@
       "loadingTextColor": "#000000",
       "alignStars": "flex-start",
       "twoLine": false,
-      "showDate": false
+      "showDate": false,
+      "showRating": false,
+      "oldPlatform": false,
+      "topPositionAuthor": false,
+      "emDash": false,
+      "hideLoader": false
     }
   },
   {
@@ -552,7 +662,13 @@
       "loadingTextColor": "#000000",
       "arrowDesigns": "default",
       "showRating": false,
-      "adaptive": false
+      "adaptive": false,
+      "hideArrowsOnMobile": false,
+      "oldPlatform": false,
+      "hideLoader": false,
+      "emDash": false,
+      "hideName": false,
+      "hideDate": false
     }
   },
   {
@@ -570,7 +686,9 @@
     "widgetSettings": {
       "layout": "carousel",
       "siteAlias": "",
-      "capButton": false
+      "capButton": false,
+      "locationId": "",
+      "perPage": ""
     }
   },
   {
@@ -602,7 +720,10 @@
           "phoneNumber2": "555-555-5555",
           "directionsURL": "",
           "overwriteGetDirections": false,
-          "email": ""
+          "email": "",
+          "noPhoto": false,
+          "multiNumber": false,
+          "excludeFromBounds": false
         }
       ],
       "DesktopZoomOffset": "0",
@@ -632,7 +753,17 @@
       "svgSelectedIconHover": "#ff0000",
       "active-hover-bg": "#395585",
       "thumb-color": "#a9a9a9",
-      "track-color": "#dcdcdc"
+      "track-color": "#dcdcdc",
+      "hideIcon": false,
+      "locationListTop": false,
+      "toggle1": true,
+      "filterHue": false,
+      "filterTileLayerHover": false,
+      "filterBrightnessHover": false,
+      "filterOpacityHover": false,
+      "filterHueHover": false,
+      "locationNameCaps": false,
+      "popupTitleCaps": false
     }
   },
   {
@@ -646,7 +777,7 @@
     "limitations": "A filled-in Staff ID opens the first bio on the whole page with the same ID. Versions before 90: blank Staff IDs clash when a page has two or more Staff widgets.",
     "notes": "staff[N].staff_id (\"Staff ID\" in the editor): leave blank normally (each button opens its own widget's bio). Set the same ID on two entries only so both open one bio; the entry that comes first on the page is the one that opens. Exact, case-sensitive match. The Read Bio button only shows when staff-bio has text. Recipe 2.5.",
     "widgetId": "54c3cf547fb74270add760aa4c7ae25d",
-    "widgetVersion": "90",
+    "widgetVersion": "91",
     "widgetSettings": {
       "columns": "1",
       "staff": [
@@ -694,7 +825,8 @@
       "limitBtnAlign": "flex-start",
       "showMore": false,
       "hideBoxShadow": false,
-      "fixedHeightModal": false
+      "fixedHeightModal": false,
+      "tabletImageHeight": ""
     }
   },
   {
@@ -725,7 +857,15 @@
           "btn_phone_text": "CALL",
           "btn_phone_link": {
             "href": "/home"
-          }
+          },
+          "name": "",
+          "title": "",
+          "hideImage": false,
+          "email": "",
+          "phone": "",
+          "phone_2": "",
+          "btn_email": false,
+          "btn_phone": false
         }
       ],
       "numberOfColumns": "threeCol"
@@ -748,10 +888,18 @@
         {
           "bio": "<br>",
           "img": "https://tukios-website-assets.s3.amazonaws.com/default-assets/avatar.png",
-          "img2": "https://tukios-website-assets.s3.amazonaws.com/default-assets/avatar.png"
+          "img2": "https://tukios-website-assets.s3.amazonaws.com/default-assets/avatar.png",
+          "name": "",
+          "position": "",
+          "email": "",
+          "phone": "",
+          "phone2": "",
+          "imageTransition": false
         }
       ],
-      "bio-scroll": false
+      "bio-scroll": false,
+      "no-bio-scroll": false,
+      "belowBio": false
     }
   },
   {
@@ -765,7 +913,7 @@
     "limitations": "",
     "notes": "Shows services added to obituaries, not events. Badge colors go by service type or branch.",
     "widgetId": "4b98cd58643447bd927c4758c077b014",
-    "widgetVersion": "294",
+    "widgetVersion": "295",
     "widgetSettings": {
       "displayNameOptions": "fullName",
       "maxEvents": "4",
@@ -831,7 +979,16 @@
       "massBadgeColor": "#469990",
       "IntermentBadgeColor": "#000075",
       "cremationBadgeColor": "#f032e6",
-      "otherBadgeColor": "#f8b226"
+      "otherBadgeColor": "#f8b226",
+      "filterLocation": false,
+      "hideEventTime": false,
+      "hideEndTime": false,
+      "hideBadges": false,
+      "moveSidebarBelow": false,
+      "removeBranchDash": false,
+      "dashReplacement": "",
+      "hideSidebar": false,
+      "showDayWeekMobile": false
     }
   },
   {
@@ -862,7 +1019,11 @@
       "newEnv": "prod",
       "customEnvironment": "http://localhost",
       "loadingTextColor": "#000000",
-      "badgeColor": "#48449c"
+      "badgeColor": "#48449c",
+      "hideEventTime": false,
+      "hideEndTime": false,
+      "hideBadges": false,
+      "buttonsBelowCal": false
     }
   },
   {
@@ -876,14 +1037,20 @@
     "limitations": "",
     "notes": "Events are entered in Manage2. Default for any events request that doesn't say \"calendar.\"",
     "widgetId": "f4b3d40792024bb68d20cc6a8f35d01f",
-    "widgetVersion": "211",
+    "widgetVersion": "215",
     "widgetSettings": {
       "headerText": "Upcoming Events",
       "numberOfEvents": "6",
       "newEnv": "prod",
       "customEnvironment": "http://localhost",
       "errorTextColor": "#000000",
-      "hideHeader": false
+      "hideHeader": false,
+      "disableSlider": false,
+      "showGrid": false,
+      "showDescription": false,
+      "showServicesOnly": false,
+      "desktopColumns": "3",
+      "tabletColumns": "2"
     }
   },
   {
@@ -920,7 +1087,8 @@
       "showGriefShare": true,
       "showGrieving": true,
       "showDougyCenter": false,
-      "btnTextUppercase": false
+      "btnTextUppercase": false,
+      "resourceBorderRadius": ""
     }
   },
   {
@@ -941,13 +1109,16 @@
           "resourceImage": "https://irp.cdn-website.com/88dc655b/dms3rep/multi/resource-placeholder-image.jpg",
           "titleText": "Resource Title",
           "descText": "Add description of this resource",
-          "resourceBtnText": "Learn More"
+          "resourceBtnText": "Learn More",
+          "reverseCol": false
         }
       ],
       "hideChainSVG": true,
       "contentLineHeight": "",
       "hideGoodTrust": false,
-      "btnTextUppercase": false
+      "btnTextUppercase": false,
+      "addAdditionalResources": false,
+      "hideSepioGuard": false
     }
   },
   {
@@ -986,7 +1157,7 @@
       "fhName": "{{BUSINESS_NAME}}",
       "smsTitle": "SMS Text Messaging Terms",
       "hideTextShadow": true,
-      "smsDesc": "<p class=\"rteBlock\">By opting in to receive SMS text messages from our website, you agree to the following terms. SMS communications offered through this site are delivered by a third-party service provider. Your participation in the SMS program is voluntary.</p><br><p class=\"rteBlock\"><strong>Use of the Service</strong></p><p class=\"rteBlock\">By providing your mobile number and opting in, you authorize our third-party provider to send you text messages related to services, scheduling, updates, or other information you have requested. Message frequency may vary. </p><br><p class=\"rteBlock\"><strong>User Responsibilities</strong></p><p class=\"rteBlock\">You agree that the mobile number you provide is your own and that you are authorized to receive messages at that number. You are responsible for ensuring your contact information remains accurate.</p><br><p class=\"rteBlock\"><strong>Opt-Out</strong></p><p class=\"rteBlock\">You may opt out of SMS messaging at any time by replying STOP to any message. After opting out, you will no longer receive text messages unless you opt in again.</p><br><p class=\"rteBlock\"><strong>Third-Party Operation</strong></p><p class=\"rteBlock\">Because SMS services are facilitated by an external provider, their terms and policies may also apply in addition to these Terms of Use. We are not responsible for delays, failures, or errors in message delivery caused by the third-party provider or your mobile carrier.</p><br><p class=\"rteBlock\"><strong>Message &amp; Data Rates</strong></p><p class=\"rteBlock\">Standard message and data rates may apply. You are solely responsible for any fees charged by your mobile carrier.</p><br><p class=\"rteBlock\"><strong>No Warranties</strong></p><p class=\"rteBlock\">SMS messaging is provided on an “as available” basis. We do not guarantee message delivery times or uninterrupted access to the SMS service.</p>",
+      "smsDesc": "<p class=\"rteBlock\">By opting in to receive SMS text messages from our website, you agree to the following terms. SMS communications offered through this site are delivered by a third-party service provider. Your participation in the SMS program is voluntary.</p><br><p class=\"rteBlock\"><strong>Use of the Service</strong></p><p class=\"rteBlock\">By providing your mobile number and opting in, you authorize our third-party provider to send you text messages related to services, scheduling, updates, or other information you have requested. Message frequency may vary. </p><br><p class=\"rteBlock\"><strong>User Responsibilities</strong></p><p class=\"rteBlock\">You agree that the mobile number you provide is your own and that you are authorized to receive messages at that number. You are responsible for ensuring your contact information remains accurate.</p><br><p class=\"rteBlock\"><strong>Opt-Out</strong></p><p class=\"rteBlock\">You may opt out of SMS messaging at any time by replying STOP to any message. After opting out, you will no longer receive text messages unless you opt in again.</p><br><p class=\"rteBlock\"><strong>Third-Party Operation</strong></p><p class=\"rteBlock\">Because SMS services are facilitated by an external provider, their terms and policies may also apply in addition to these Terms of Use. We are not responsible for delays, failures, or errors in message delivery caused by the third-party provider or your mobile carrier.</p><br><p class=\"rteBlock\"><strong>Message &amp; Data Rates</strong></p><p class=\"rteBlock\">Standard message and data rates may apply. You are solely responsible for any fees charged by your mobile carrier.</p><br><p class=\"rteBlock\"><strong>No Warranties</strong></p><p class=\"rteBlock\">SMS messaging is provided on an “as available” basis. We do not guarantee message delivery times or uninterrupted access to the SMS service.</p>",
       "smsSection": false
     }
   },
@@ -1016,7 +1187,15 @@
       "tabletTextAlign": "CENTER",
       "mobileTextAlign": "CENTER",
       "numOfColumnsDesktop": "2",
-      "numOfColumnsTablet": "2"
+      "numOfColumnsTablet": "2",
+      "useSpecificFolders": false,
+      "titleCaps": false,
+      "titleCaseSubNav": false,
+      "navCaps": false,
+      "sequential": false,
+      "titleTextShadow": false,
+      "underlineOnHover": false,
+      "paddingRightTablet": ""
     }
   },
   {
@@ -1030,7 +1209,7 @@
     "limitations": "",
     "notes": "Footer only. funeralHomeName is connected to Business Info.",
     "widgetId": "30c5b9e57eb14998838c5ff93aff493a",
-    "widgetVersion": "23",
+    "widgetVersion": "24",
     "widgetSettings": {
       "funeralHomeName": "{{BUSINESS_NAME}}",
       "copyrightext": ". All Rights Reserved.",
@@ -1038,7 +1217,9 @@
       "adminlogin": true,
       "admintext": "Admin Login",
       "states": "none",
-      "showStateDisclosure": false
+      "showStateDisclosure": false,
+      "sso": false,
+      "hideCopyRightText": false
     }
   },
   {
@@ -1073,7 +1254,12 @@
           "c5type": "check",
           "c3text": "",
           "c4text": "",
-          "c5text": ""
+          "c5text": "",
+          "c1helper": "",
+          "c2helper": "",
+          "c3helper": "",
+          "c4helper": "",
+          "c5helper": ""
         },
         {
           "label": "Service Name",
@@ -1086,7 +1272,12 @@
           "c5type": "check",
           "c3text": "",
           "c4text": "",
-          "c5text": ""
+          "c5text": "",
+          "c1helper": "",
+          "c2helper": "",
+          "c3helper": "",
+          "c4helper": "",
+          "c5helper": ""
         },
         {
           "label": "Service Name",
@@ -1099,7 +1290,12 @@
           "c5type": "check",
           "c3text": "",
           "c4text": "",
-          "c5text": ""
+          "c5text": "",
+          "c1helper": "",
+          "c2helper": "",
+          "c3helper": "",
+          "c4helper": "",
+          "c5helper": ""
         },
         {
           "label": "Service Name",
@@ -1112,7 +1308,12 @@
           "c5type": "check",
           "c3text": "",
           "c4text": "",
-          "c5text": ""
+          "c5text": "",
+          "c1helper": "",
+          "c2helper": "",
+          "c3helper": "",
+          "c4helper": "",
+          "c5helper": ""
         },
         {
           "label": "Service Name",
@@ -1125,7 +1326,12 @@
           "c5type": "check",
           "c3text": "",
           "c4text": "",
-          "c5text": ""
+          "c5text": "",
+          "c1helper": "",
+          "c2helper": "",
+          "c3helper": "",
+          "c4helper": "",
+          "c5helper": ""
         },
         {
           "label": "Service Name",
@@ -1138,9 +1344,24 @@
           "c5type": "check",
           "c3text": "",
           "c4text": "",
-          "c5text": ""
+          "c5text": "",
+          "c1helper": "",
+          "c2helper": "",
+          "c3helper": "",
+          "c4helper": "",
+          "c5helper": ""
         }
-      ]
+      ],
+      "col1Price": "",
+      "col1Helper": "or payments of $ /month",
+      "col2Price": "",
+      "col2Helper": "or payments of $ /month",
+      "col3Price": "",
+      "col3Helper": "",
+      "col4Price": "",
+      "col4Helper": "",
+      "col5Price": "",
+      "col5Helper": ""
     }
   },
   {
@@ -1149,10 +1370,10 @@
     "name": "Header CTAs (flex)",
     "category": "template",
     "demoLink": "",
-    "description": "Header buttons and links with optional icons, a phone/email link, and an optional dropdown of locations.",
+    "description": "Original header buttons widget: buttons and links with optional icons, a phone/email link, and an optional dropdown of locations. Has extra toggles and one-off settings kept for older sites that may still use them.",
     "useCase": "Header",
     "limitations": "",
-    "notes": "Header only. Adding a contact item to an existing one: recipe 2.16.",
+    "notes": "Header only. Adding a contact item to an existing one: recipe 2.16. Header CTA 2.0 is the cleaned-up version.",
     "widgetId": "1ec24720cc794bdfa0006cfac110eb1f",
     "widgetVersion": "181",
     "widgetSettings": {
@@ -1164,7 +1385,11 @@
           "removeWhiteSpace": false,
           "button": true,
           "ctaText": "Contact Us",
-          "ctaTextLink": ""
+          "ctaTextLink": "",
+          "richText": false,
+          "changePosition": false,
+          "clickToText": false,
+          "tabHidden": false
         },
         {
           "hasIcon": true,
@@ -1173,7 +1398,11 @@
           "removeWhiteSpace": false,
           "button": true,
           "ctaText": "Contact Us",
-          "ctaTextLink": ""
+          "ctaTextLink": "",
+          "richText": false,
+          "changePosition": false,
+          "clickToText": false,
+          "tabHidden": false
         },
         {
           "hasIcon": true,
@@ -1182,7 +1411,11 @@
           "removeWhiteSpace": false,
           "button": true,
           "ctaText": "Contact Us",
-          "ctaTextLink": ""
+          "ctaTextLink": "",
+          "richText": false,
+          "changePosition": false,
+          "clickToText": false,
+          "tabHidden": false
         }
       ],
       "dynamicCtaIcon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 256 1792 1408\"> <path d=\"M1792 710v794q0 66-47 113t-113 47h-1472q-66 0-113-47t-47-113v-794q44 49 101 87 362 246 497 345 57 42 92.5 65.5t94.5 48 110 24.5h1 1q51 0 110-24.5t94.5-48 92.5-65.5q170-123 498-345 57-39 100-87zM1792 416q0 79-49 151t-122 123q-376 261-468 325-10 7-42.5 30.5t-54 38-52 32.5-57.5 27-50 9h-1-1q-23 0-50-9t-57.5-27-52-32.5-54-38-42.5-30.5q-91-64-262-182.5t-205-142.5q-62-42-117-115.5t-55-136.5q0-78 41.5-130t118.5-52h1472q65 0 112.5 47t47.5 113z\"></path> \r\n</svg>",
@@ -1218,7 +1451,12 @@
       ],
       "justify-content": "flex-end",
       "flex-direction": "row",
-      "dynamicLink": false
+      "dynamicLink": false,
+      "dynamicHasIcon": false,
+      "dynamicRichText": false,
+      "ddremoveWhiteSpace": false,
+      "ddchangePosition": false,
+      "tabletFont": false
     }
   },
   {
@@ -1227,7 +1465,7 @@
     "name": "Header CTA 2.0",
     "category": "",
     "demoLink": "",
-    "description": "Header buttons and links with optional icons, a phone/email link, and an optional dropdown of locations.",
+    "description": "Cleaned-up version of Header CTAs (flex): the same header buttons and links with optional icons, a phone/email link, and an optional dropdown of locations, without the rarely used one-off settings. Options are mostly design styles.",
     "useCase": "Header",
     "limitations": "",
     "notes": "Header only.",
@@ -1242,7 +1480,8 @@
           "removeWhiteSpace": true,
           "button": true,
           "ctaText": "Contact Us",
-          "ctaTextLink": ""
+          "ctaTextLink": "",
+          "changePosition": false
         },
         {
           "hasIcon": true,
@@ -1251,7 +1490,8 @@
           "removeWhiteSpace": true,
           "button": true,
           "ctaText": "Contact Us",
-          "ctaTextLink": ""
+          "ctaTextLink": "",
+          "changePosition": false
         },
         {
           "hasIcon": true,
@@ -1260,7 +1500,8 @@
           "removeWhiteSpace": true,
           "button": true,
           "ctaText": "Contact Us",
-          "ctaTextLink": ""
+          "ctaTextLink": "",
+          "changePosition": false
         }
       ],
       "dynamicLink": false,
@@ -1282,24 +1523,28 @@
           "dropdownLinkText": "Location: (555) 555-5555",
           "dropdownLink": {
             "href": "/home"
-          }
+          },
+          "useConnectedDropdownLink": false
         },
         {
           "dropdownLinkText": "Location: (555) 555-5555",
           "dropdownLink": {
             "href": "/home"
-          }
+          },
+          "useConnectedDropdownLink": false
         },
         {
           "dropdownLinkText": "Location: (555) 555-5555",
           "dropdownLink": {
             "href": "/home"
-          }
+          },
+          "useConnectedDropdownLink": false
         }
       ],
       "justify-content": "flex-end",
       "flex-direction": "row",
-      "showDropdown": false
+      "showDropdown": false,
+      "ddchangePosition": false
     }
   },
   {
@@ -1331,7 +1576,8 @@
       "hasIcon": false,
       "linkTwo": false,
       "overwriteMapLink": false,
-      "mapLink": ""
+      "mapLink": "",
+      "enableMultipleLink": false
     }
   },
   {
@@ -1361,7 +1607,7 @@
     "limitations": "",
     "notes": "",
     "widgetId": "130bfd9ada864788986844b46d8b9da3",
-    "widgetVersion": "19",
+    "widgetVersion": "20",
     "widgetSettings": {
       "numCols": "3",
       "numColsTab": "3",
@@ -1425,7 +1671,9 @@
     "widgetSettings": {
       "currentFolder": "Resources",
       "navAlignment": "vertical",
-      "desktopClickExpand": false
+      "desktopClickExpand": false,
+      "forceNavCap": false,
+      "forceSubnavCap": false
     }
   },
   {
@@ -1462,7 +1710,8 @@
         }
       ],
       "dividerSize": "1",
-      "hideHeaderDivider": false
+      "hideHeaderDivider": false,
+      "toggle1": false
     }
   },
   {
@@ -1486,7 +1735,8 @@
             "href": "/home"
           }
         }
-      ]
+      ],
+      "dropUp": false
     }
   },
   {
@@ -1500,7 +1750,7 @@
     "limitations": "",
     "notes": "",
     "widgetId": "9b1b2ac5c83b46fb80b2ea8fdaf430df",
-    "widgetVersion": "4",
+    "widgetVersion": "5",
     "widgetSettings": {
       "logo": [
         {
@@ -1632,7 +1882,7 @@
     "name": "Location Slider",
     "category": "additional",
     "demoLink": "",
-    "description": "Slider of location cards, each with an image or icon, title, description, and Get Directions button.",
+    "description": "Slider of location cards, each with an image or icon, title, description, and Get Directions button. Shows 3 at a time on desktop and 2 on tablet, with arrows and dots.",
     "useCase": "Multi-location sites",
     "limitations": "",
     "notes": "",
@@ -1649,7 +1899,10 @@
           "largeTitle": "<p class=\"rteBlock\">Large Title</p><p class=\"rteBlock\">Text Box</p>",
           "description": "<p class=\"rteBlock\">Description or Contact Info (linkable)</p>",
           "buttonText": "Get Directions",
-          "showImage": false
+          "showImage": false,
+          "showIcon": false,
+          "showLargeTitle": false,
+          "hideDesc": false
         },
         {
           "slideImage": "https://irp.cdn-website.com/5a1a405e/dms3rep/multi/fh-placeholder.jpg",
@@ -1658,7 +1911,10 @@
           "largeTitle": "<p class=\"rteBlock\">Large Title</p><p class=\"rteBlock\">Text Box</p>",
           "description": "<p class=\"rteBlock\">Description or Contact Info (linkable)</p>",
           "buttonText": "Get Directions",
-          "showImage": false
+          "showImage": false,
+          "showIcon": false,
+          "showLargeTitle": false,
+          "hideDesc": false
         },
         {
           "slideImage": "https://irp.cdn-website.com/5a1a405e/dms3rep/multi/fh-placeholder.jpg",
@@ -1667,7 +1923,10 @@
           "largeTitle": "<p class=\"rteBlock\">Large Title</p><p class=\"rteBlock\">Text Box</p>",
           "description": "<p class=\"rteBlock\">Description or Contact Info (linkable)</p>",
           "buttonText": "Get Directions",
-          "showImage": false
+          "showImage": false,
+          "showIcon": false,
+          "showLargeTitle": false,
+          "hideDesc": false
         }
       ],
       "iconAlign": "center",
@@ -1733,7 +1992,17 @@
       "nextBtnText": "Next",
       "prevBtnText": "Back",
       "submBtnText": "Submit",
-      "newEnv": "prod"
+      "newEnv": "prod",
+      "redirectForm": false,
+      "show-title-desc": false,
+      "s-1-a-f": false,
+      "step1-af-title": "",
+      "s-2-a-f": false,
+      "step2-af-title": "Enter Question Here",
+      "s-3-a-f": false,
+      "s-4-a-f": false,
+      "hide-box-shadow": false,
+      "btnCapText": false
     }
   },
   {
@@ -1749,7 +2018,15 @@
     "widgetId": "554987842e9645b0b8f871efad41782a",
     "widgetVersion": "99",
     "widgetSettings": {
-      "showOnDevice": "all"
+      "showOnDevice": "all",
+      "showSpecificLangs": false,
+      "availableLangs": "en,es",
+      "customLook": false,
+      "simpleLayout": false,
+      "autoTranslate": false,
+      "container": false,
+      "toggle1": false,
+      "circleFlags": false
     }
   },
   {
